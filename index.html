@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="sk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volejbalový vianočný turnaj 2026</title><meta name="robots" content="noindex">
+<meta name="description" content="Harmonogram, rozpis zápasov, výsledky a tabuľky.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#f1f0eb;--card:#fff;--ink:#223c4b;--muted:#48606e;--line:#cfd6d6;--field:#5d7583;--accent:#14699a;--mine:#fbe3a6;--mineink:#221f7f;
+--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px}
+@media(prefers-color-scheme:dark){:root{--bg:#14202b;--card:#1c2d3a;--ink:#eef0ec;--muted:#adc0cb;--line:#34495a;--field:#8299a7;--accent:#5fbdee}}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+header,section,footer{padding:var(--s6) max(5vw,16px)}.in{max-width:1080px;margin:auto}
+section:nth-of-type(odd){background:var(--card)}
+header{background:#f1f0eb;color:#223c4b;padding-block:var(--s5) 0}
+header .in{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:var(--s4);align-items:center}
+h1,h2,time.big{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.2;margin:0}
+h1{font-size:clamp(32px,8vw,76px);line-height:1.12;text-transform:uppercase;color:#14699a;text-shadow:2px 2px 0 #c5d5d0}
+h1 span{display:table;font-size:.6em;background:#eeaa10;color:#221f7f;text-shadow:none;padding:0 .25em;margin-top:var(--s2)}
+header p{font-weight:600;margin:var(--s3) 0 var(--s4)}header img{width:100%;max-width:300px;height:auto;display:block;margin:auto;mix-blend-mode:darken;clip-path:polygon(15% 0,100% 0,100% 100%,0 100%,0 5%,15% 5%)}
+nav{position:sticky;top:0;z-index:2;background:#2a9bd3}nav div{display:flex;max-width:1080px;margin:auto}
+nav a{flex:1;text-align:center;padding:var(--s3) var(--s1);min-height:48px;color:#0b1f2b;font-weight:700;text-decoration:none}
+h2{font-size:28px;margin-bottom:var(--s3)}h3{font-size:18px;margin:0 0 var(--s2)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:var(--s6)}
+table{width:100%;border-collapse:collapse}th,td{text-align:right;padding:var(--s2) var(--s1);border-top:1px solid var(--line)}th:first-child,td:first-child{text-align:left;overflow-wrap:anywhere}
+ul{list-style:none;margin:0;padding:0}
+#games li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:var(--s1) var(--s2);padding:var(--s3) var(--s1);border-top:1px solid var(--line);align-items:baseline}
+.po{margin-top:var(--s6)}#games time{font-weight:700}#games small{display:block;color:var(--muted);font-size:14px}#games b{font-weight:600}
+.sc{font-weight:700;text-align:right;white-space:nowrap}.sc small{font-weight:400}
+.me{background:var(--mine);color:var(--mineink)}#games .me small{color:var(--mineink)}
+label{display:block;font-weight:600;margin-bottom:var(--s5)}select{display:block;width:100%;max-width:340px;height:48px;margin-top:var(--s1);padding:0 var(--s3);font:600 16px Barlow,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--field);border-radius:6px}
+#plan li{display:grid;grid-template-columns:84px 1fr;gap:var(--s4);padding:var(--s3) 0;border-top:1px solid var(--line);align-items:baseline}time.big{font-size:24px}
+.note{color:var(--muted);margin:0 0 var(--s4)}.note:empty{display:none}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}nav a:focus-visible{outline-color:#0b1f2b;outline-offset:-4px}
+</style></head><body>
+<header><div class="in"><div><h1>Volejbalový <span>vianočný turnaj</span></h1><p>28. 12. 2026, Mestská športová hala</p></div><img src="hrac.jpg" width="745" height="1105" alt=""></div></header>
+<nav aria-label="Sekcie"><div><a href="#tabulky">Tabuľky</a><a href="#zapasy">Zápasy</a><a href="#harmonogram">Program</a></div></nav>
+<section id="tabulky"><div class="in"><h2>Tabuľky</h2><p class="note" id="state" role="status">Načítavam výsledky…</p><div class="cols" id="tables"></div></div></section>
+<section id="zapasy"><div class="in"><h2>Rozpis a výsledky</h2><p class="note">Časy sú orientačné. Buďte pri ihrisku pripravení skôr.</p>
+<label for="team">Zvýrazniť môj tím<select id="team"><option value="">Všetky tímy</option></select></label><div id="games"></div></div></section>
+<section id="harmonogram"><div class="in"><h2>Harmonogram</h2><ul id="plan"></ul></div></section>
+<script src="app.js"></script></body></html>

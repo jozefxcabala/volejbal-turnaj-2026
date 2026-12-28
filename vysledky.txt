@@ -1,0 +1,39 @@
+# Skóre napíš na koniec riadku za poslednú čiaru |, sety oddeľ medzerou.
+# Príklad: A1 | 12:30 | Tím – Tím | 15:10 12:15
+
+# Skupina A
+A1 | 12:30 | Mičigenský zamascenci – Divoké smeče | 
+A2 | 12:55 | Bonpari – Starci | 
+A3 | 13:20 | Mičigenský zamascenci – Dream team | 
+A4 | 13:45 | Divoké smeče – Bonpari | 
+A5 | 14:10 | Starci – Dream team | 
+A6 | 14:35 | Mičigenský zamascenci – Bonpari | 
+A7 | 15:00 | Divoké smeče – Dream team | 
+A8 | 15:25 | Mičigenský zamascenci – Starci | 
+A9 | 15:50 | Bonpari – Dream team | 
+A10 | 16:15 | Divoké smeče – Starci | 
+
+# Skupina B
+B1 | 12:30 | Nebezpeční sninčania – Ťahana nahra | 
+B2 | 12:55 | Šišu šišu – Mačiatka | 
+B3 | 13:20 | Nebezpeční sninčania – Čarodejníci | 
+B4 | 13:45 | Ťahana nahra – Šišu šišu | 
+B5 | 14:10 | Mačiatka – Čarodejníci | 
+B6 | 14:35 | Nebezpeční sninčania – Šišu šišu | 
+B7 | 15:00 | Ťahana nahra – Čarodejníci | 
+B8 | 15:25 | Nebezpeční sninčania – Mačiatka | 
+B9 | 15:50 | Šišu šišu – Čarodejníci | 
+B10 | 16:15 | Ťahana nahra – Mačiatka | 
+
+# Play-off
+S1 | 16:45 | Semifinále 1: 1.A – 2.B | 
+S2 | 16:45 | Semifinále 2: 1.B – 2.A | 
+M7 | 17:20 | O 7. miesto: 4.A – 4.B | 
+M9 | 17:20 | O 9. miesto: 5.A – 5.B | 
+M5 | 17:55 | O 5. miesto: 3.A – 3.B | 
+M3 | 17:55 | O 3. miesto: porazení semifinalisti | 
+F | 18:30 | Finále | 
+
+# Len ak o poradí rozhodne žreb: vypíš všetkých 5 tímov oddelených čiarkou
+PA | | Poradie skupiny A | 
+PB | | Poradie skupiny B | 
