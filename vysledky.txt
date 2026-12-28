@@ -3,7 +3,7 @@
 
 # Skupina A
 A1 | 12:30 | Mičigenský zamascenci – Divoké smeče | 15:9 12:15
-A2 | 12:55 | Bonpari – Starci | 
+A2 | 12:55 | Bonpari – Starci | 7:15 11:15
 A3 | 13:20 | Mičigenský zamascenci – Dream team | 
 A4 | 13:45 | Divoké smeče – Bonpari | 
 A5 | 14:10 | Starci – Dream team | 
