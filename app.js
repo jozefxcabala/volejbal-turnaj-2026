@@ -19,7 +19,7 @@ const score = (m, raw = '') => {
   const sets = [...raw.matchAll(/(\d+)\s*:\s*(\d+)/g)].map(x => [+x[1], +x[2]]);
   let a = 0, b = 0, d = 0, ok = true;
   sets.forEach(([x, y], k) => {
-    const lim = m.g ? [15] : k === 2 ? [10] : ['M5', 'M3', 'F'].includes(m.id) ? [15, 20] : [15];
+    const lim = m.g ? [15] : k === 2 ? (m.id === 'M7' ? [10, 15] : [10]) : ['M5', 'M3', 'F'].includes(m.id) ? [15, 20] : [15];
     if (!lim.includes(Math.max(x, y)) || x === y || (!m.g && (a === 2 || b === 2))) ok = false;
     x > y ? a++ : b++; d += x - y;
   });
