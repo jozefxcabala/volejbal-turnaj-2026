@@ -9,7 +9,7 @@ A4 | 13:45 | Divoké smeče – Bonpari | 15:8 15:9
 A5 | 14:10 | Starci – Dream team | 15:14 15:11
 A6 | 14:35 | Mičigenský zamascenci – Bonpari | 15:6 15:4
 A7 | 15:00 | Divoké smeče – Dream team | 11:15 15:9
-A8 | 15:25 | Mičigenský zamascenci – Starci | 
+A8 | 15:25 | Mičigenský zamascenci – Starci | 15:8 8:15
 A9 | 15:50 | Bonpari – Dream team | 
 A10 | 16:15 | Divoké smeče – Starci | 
 
@@ -21,8 +21,8 @@ B4 | 13:45 | Ťahana nahra – Šišu šišu | 15:10 15:7
 B5 | 14:10 | Mačiatka – Čarodejníci | 15:5 15:5
 B6 | 14:35 | Nebezpeční sninčania – Šišu šišu | 15:3 15:6
 B7 | 15:00 | Ťahana nahra – Čarodejníci | 15:9 15:5
-B8 | 15:25 | Nebezpeční sninčania – Mačiatka | 
-B9 | 15:50 | Šišu šišu – Čarodejníci | 
+B8 | 15:25 | Nebezpeční sninčania – Mačiatka | 15:4 15:8
+B9 | 15:50 | Šišu šišu – Čarodejníci | 15:9 15:11
 B10 | 16:15 | Ťahana nahra – Mačiatka | 
 
 # Play-off
