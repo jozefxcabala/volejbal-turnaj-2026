@@ -4,7 +4,7 @@
 # Skupina A
 A1 | 12:30 | Mičigenský zamascenci – Divoké smeče | 15:9 12:15
 A2 | 12:55 | Bonpari – Starci | 7:15 11:15
-A3 | 13:20 | Mičigenský zamascenci – Dream team | 
+A3 | 13:20 | Mičigenský zamascenci – Dream team | 11:15 15:11
 A4 | 13:45 | Divoké smeče – Bonpari | 
 A5 | 14:10 | Starci – Dream team | 
 A6 | 14:35 | Mičigenský zamascenci – Bonpari | 
@@ -16,7 +16,7 @@ A10 | 16:15 | Divoké smeče – Starci |
 # Skupina B
 B1 | 12:30 | Nebezpeční sninčania – Ťahana nahra | 15:6 11:15
 B2 | 12:55 | Šišu šišu – Mačiatka | 10:15 12:15
-B3 | 13:20 | Nebezpeční sninčania – Čarodejníci | 
+B3 | 13:20 | Nebezpeční sninčania – Čarodejníci | 15:0 15:3
 B4 | 13:45 | Ťahana nahra – Šišu šišu | 
 B5 | 14:10 | Mačiatka – Čarodejníci | 
 B6 | 14:35 | Nebezpeční sninčania – Šišu šišu | 
