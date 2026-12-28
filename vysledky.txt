@@ -2,7 +2,7 @@
 # Príklad: A1 | 12:30 | Tím – Tím | 15:10 12:15
 
 # Skupina A
-A1 | 12:30 | Mičigenský zamascenci – Divoké smeče | 
+A1 | 12:30 | Mičigenský zamascenci – Divoké smeče | 15:9 12:15
 A2 | 12:55 | Bonpari – Starci | 
 A3 | 13:20 | Mičigenský zamascenci – Dream team | 
 A4 | 13:45 | Divoké smeče – Bonpari | 
