@@ -63,6 +63,9 @@ const draw = () => {
     if (s.end) { out['W' + id] = s.a > s.b ? a : b; out['L' + id] = s.a > s.b ? b : a }
     return row(m, name, a, b, s, mine);
   });
+  const wait = { F: 'rozhodne finále', M3: 'rozhodne zápas o 3. miesto' };
+  $('rank').replaceChildren(...['F', 'M3', 'M5', 'M7', 'M9'].flatMap(id => ['W' + id, 'L' + id]).map((k, i) =>
+    el('li', !out[k] ? 'wait' : out[k] === mine ? 'me' : '', el('span', '', `${i + 1}.`), out[k] || wait[k.slice(1)] || 'ešte sa hrá')));
   $('games').replaceChildren(el('div', 'cols', ...['A', 'B'].map((g, i) => el('div', '', el('h3', '', `Skupina ${g}, ihrisko ${i + 1}`),
     el('ul', '', ...GROUP.filter(m => m.g === g).map(m => row(m, '', m.a, m.b, score(m, res[m.id]), mine)))))), el('h3', 'po', 'Play-off'), el('ul', '', ...po));
 };

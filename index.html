@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="sk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Volejbalový vianočný turnaj 2026</title><meta name="version" content="13"><meta name="robots" content="noindex">
+<title>Volejbalový vianočný turnaj 2026</title><meta name="version" content="14"><meta name="robots" content="noindex">
 <meta name="description" content="Harmonogram, rozpis zápasov, výsledky a tabuľky.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600;700&display=swap">
 <style>
@@ -31,11 +31,13 @@ label{display:block;font-weight:600;margin-bottom:var(--s5)}select{display:block
 #plan li{display:grid;grid-template-columns:84px 1fr;gap:var(--s4);padding:var(--s3) 0;border-top:1px solid var(--line);align-items:baseline}time.big{font-size:24px}
 .rules ul{list-style:disc;padding-left:20px}.rules li{margin-bottom:var(--s2)}
 #tables td:last-child{font-weight:700}#tables th:nth-child(n+2),#tables td:nth-child(n+2){white-space:nowrap}.legend{margin:var(--s4) 0 0;font-size:14px}@media(max-width:420px){#tables table{font-size:15px}#tables th,#tables td{padding-inline:3px}}
-.wish{margin-top:var(--s6);padding-top:var(--s5);border-top:1px solid var(--line);max-width:65ch}.wish p{margin:0 0 var(--s3)}@media(max-width:420px){nav a{font-size:15px;padding-inline:2px}}
+#rank{list-style:none;margin:0;padding:0;max-width:560px}#rank li{display:grid;grid-template-columns:52px 1fr;align-items:center;padding:var(--s2) var(--s1);border-top:1px solid var(--line);font-weight:600}#rank span{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:20px}#rank li:nth-child(-n+3){font-size:20px}#rank li:nth-child(-n+3) span{font-size:30px;line-height:1.3}#rank .wait{color:var(--muted);font-weight:400}
+.wish{margin-top:var(--s6);padding-top:var(--s5);border-top:1px solid var(--line);max-width:65ch}.wish p{margin:0 0 var(--s3)}@media(max-width:420px){nav a{font-size:14px;padding-inline:1px}}
 .note{color:var(--muted);margin:0 0 var(--s4)}.note:empty{display:none}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}nav a:focus-visible{outline-color:#0b1f2b;outline-offset:-4px}
 </style></head><body>
 <header><div class="in"><div><h1>Volejbalový <span>vianočný turnaj</span></h1><p>28. 12. 2026, Mestská športová hala v Humennom</p></div><img src="hrac.jpg" width="745" height="1105" alt=""></div></header>
-<nav aria-label="Sekcie"><div><a href="#tabulky">Tabuľky</a><a href="#zapasy">Zápasy</a><a href="#harmonogram">Program</a><a href="#system">Systém</a><a href="#pravidla">Pravidlá</a></div></nav>
+<nav aria-label="Sekcie"><div><a href="#poradie">Poradie</a><a href="#tabulky">Tabuľky</a><a href="#zapasy">Zápasy</a><a href="#harmonogram">Program</a><a href="#system">Systém</a><a href="#pravidla">Pravidlá</a></div></nav>
+<section id="poradie"><div class="in"><h2>Konečné poradie</h2><ol id="rank"></ol></div></section>
 <section id="tabulky"><div class="in"><h2>Tabuľky</h2><p class="note" id="state" role="status">Načítavam výsledky…</p><div class="cols" id="tables"></div><p class="note legend">Z = odohrané zápasy, Sety = vyhraté : prehraté, Lopty = dané : dostané, +/− = rozdiel lôpt</p></div></section>
 <section id="zapasy"><div class="in"><h2>Rozpis a výsledky</h2><p class="note">Časy sú orientačné. Buďte pri ihrisku pripravení skôr.</p>
 <label for="team">Zvýrazniť môj tím<select id="team"><option value="">Všetky tímy</option></select></label><div id="games"></div></div></section>
@@ -55,4 +57,4 @@ label{display:block;font-weight:600;margin-bottom:var(--s5)}select{display:block
 <div><h3>Rozhodca a fair play</h3><ul><li>Rozhodnutia rozhodcu sú počas zápasu záväzné.</li><li>V prípade nejasností komunikuje s rozhodcom kapitán družstva.</li><li>Nie je povolené urážanie, hádanie sa ani nešportové správanie.</li><li>Všetci účastníci sú povinní rešpektovať súperov, rozhodcov aj organizátorov.</li></ul></div>
 <div><h3>Nástup na zápas</h3><ul><li>Družstvá sú povinné dostaviť sa na zápas v stanovenom čase.</li><li>Ak družstvo nenastúpi v stanovenom čase, organizátor rozhodne o ďalšom postupe vrátane prípadnej kontumácie.</li></ul></div>
 </div><div class="wish"><p>Cieľom turnaja je predovšetkým športové vyžitie, vzájomná spolupráca, fair play a dobrá atmosféra.</p><p>Víťazstvo je príjemným bonusom, ale rešpekt a radosť zo spoločnej hry sú dôležitejšie.</p><p><b>Prajeme všetkým družstvám veľa šťastia!</b></p></div></div></section>
-<script src="app.js?v=13"></script></body></html>
+<script src="app.js?v=14"></script></body></html>
