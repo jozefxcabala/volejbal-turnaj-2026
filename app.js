@@ -75,6 +75,20 @@ const load = async () => {
     $('state').textContent = 'Výsledky dopĺňame po zápasoch. Stránka sa obnovuje sama.';
   } catch { $('state').textContent = 'Výsledky sa teraz nedajú načítať, skúsime to znova o minútu.' }
 };
-draw(); load(); setInterval(() => document.hidden || load(), 60000);
-document.addEventListener('visibilitychange', () => document.hidden || load());
+// GitHub Pages drží stránku v cache 10 minút. Pri novej verzii ju načítame cez novú adresu.
+// Po zmene stránky zvýš číslo v index.html na oboch miestach (meta version aj app.js?v=).
+const VERSION = document.querySelector('meta[name=version]').content;
+const update = async () => {
+  try {
+    const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return;
+    const v = new DOMParser().parseFromString(await r.text(), 'text/html').querySelector('meta[name=version]')?.content;
+    const u = new URL(location.href);
+    if (!v || v === VERSION || u.searchParams.get('v') === v) return;
+    u.searchParams.set('v', v); location.replace(u);
+  } catch {}
+};
+const refresh = () => { if (!document.hidden) { load(); update() } };
+draw(); refresh(); setInterval(refresh, 60000);
+document.addEventListener('visibilitychange', refresh);
+window.addEventListener('pageshow', e => e.persisted && refresh());
 }
