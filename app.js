@@ -26,11 +26,13 @@ const score = (m, raw = '') => {
   return { sets, a, b, d, end: ok && (m.g ? sets.length === 2 : a === 2 || b === 2) };
 };
 const table = (g, res) => {
-  const t = TEAMS[g].map(n => ({ n, z: 0, p: 0, d: 0 })), by = Object.fromEntries(t.map(x => [x.n, x])), h = {};
+  const t = TEAMS[g].map(n => ({ n, z: 0, p: 0, d: 0, sw: 0, sl: 0, f: 0, g: 0 })), by = Object.fromEntries(t.map(x => [x.n, x])), h = {};
   let done = 0;
   GROUP.filter(m => m.g === g).forEach(m => {
     const s = score(m, res[m.id]); if (!s.end) return;
     const A = by[m.a], B = by[m.b]; done++; A.z++; B.z++; A.p += s.a; B.p += s.b; A.d += s.d; B.d -= s.d;
+    A.sw += s.a; A.sl += s.b; B.sw += s.b; B.sl += s.a;
+    s.sets.forEach(([x, y]) => { A.f += x; A.g += y; B.f += y; B.g += x });
     h[m.a + '|' + m.b] = s.a - s.b; h[m.b + '|' + m.a] = s.b - s.a;
   });
   const same = x => t.filter(y => y.p === x.p).length;
@@ -51,8 +53,8 @@ let res = {};
 const draw = () => {
   const mine = $('team').value, tb = { A: table('A', res), B: table('B', res) };
   $('tables').replaceChildren(...['A', 'B'].map(g => el('div', '', el('h3', '', `Skupina ${g}`),
-    el('table', '', el('thead', '', el('tr', '', ...['Tím', 'Zápasy', 'Body', 'Lopty'].map(x => el('th', '', x)))),
-      el('tbody', '', ...tb[g].t.map((x, i) => el('tr', x.n === mine ? 'me' : '', ...[`${i + 1}. ${x.n}`, x.z, x.p, (x.d > 0 ? '+' : '') + x.d].map(v => el('td', '', String(v))))))),
+    el('table', '', el('thead', '', el('tr', '', ...['Tím', 'Z', 'Sety', 'Lopty', '+/−', 'Body'].map(x => el('th', '', x)))),
+      el('tbody', '', ...tb[g].t.map((x, i) => el('tr', x.n === mine ? 'me' : '', ...[`${i + 1}. ${x.n}`, x.z, `${x.sw}:${x.sl}`, `${x.f}:${x.g}`, (x.d > 0 ? '+' : '') + x.d, x.p].map(v => el('td', '', String(v))))))),
     ...(tb[g].tie ? [el('p', 'note', 'Rovnaký výsledok, o poradí rozhodne žreb.')] : []))));
   const ready = tb.A.full && tb.B.full, out = {};
   const who = k => /^\d/.test(k) ? (ready ? tb[k[1]].t[k[0] - 1].n : `${k[0]}.${k[1]}`) : out[k] || `${k[0] === 'W' ? 'Víťaz' : 'Porazený'} semifinále ${k[2]}`;
