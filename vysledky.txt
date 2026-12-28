@@ -15,7 +15,7 @@ A10 | 16:15 | Divoké smeče – Starci |
 
 # Skupina B
 B1 | 12:30 | Nebezpeční sninčania – Ťahana nahra | 15:6 11:15
-B2 | 12:55 | Šišu šišu – Mačiatka | 
+B2 | 12:55 | Šišu šišu – Mačiatka | 10:15 12:15
 B3 | 13:20 | Nebezpeční sninčania – Čarodejníci | 
 B4 | 13:45 | Ťahana nahra – Šišu šišu | 
 B5 | 14:10 | Mačiatka – Čarodejníci | 
